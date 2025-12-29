@@ -6,16 +6,16 @@
 #    By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/12/27 13:20:22 by macoulib          #+#    #+#              #
-#    Updated: 2025/12/27 13:20:55 by macoulib         ###   ########.fr        #
+#    Updated: 2025/12/29 17:42:28 by macoulib         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = Interface
+NAME = InterfaceAndRecap
 CX = c++
 FX = -Wall -Wextra -Werror -std=c++98
 
 SRC_DIR = src
-SRCS =  main.cpp 
+SRCS =  main.cpp AMateria.cpp Character.cpp Cure.cpp Ice.cpp MateriaSource.cpp
 OBJ_DIR = obj
 OBJS = $(SRCS:$(SRC_DIR)/%.cpp=$(OBJ_DIR)/%.o)
 

@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/24 16:12:04 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/27 10:58:34 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 20:14:00 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,5 +26,6 @@ j->makeSound();
 meta->makeSound();
 delete j ;
 delete i ;
+delete meta;
 return 0;
 }

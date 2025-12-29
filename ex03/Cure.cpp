@@ -6,25 +6,34 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 14:08:29 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/27 14:14:08 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 20:00:51 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 
-#include "main.hpp"
-
+#include "MateriaSource.hpp"
+#include "Cure.hpp"
 
 
 Cure::Cure ( ) : AMateria("Cure")
 {
-    
+    std::cout << "Cure Constructor created and this type is  " << AMateria::_type << std::endl;
 }
 
 Cure::~Cure ( ) 
 {
-    
+        std::cout << "Cure Destructor called \n";
+
 }
 
-AMateria* Cure::clone() const {
-    return new Cure(*this); // On crée une nouvelle Cure
+AMateria* Cure::clone() const
+{
+    std::cout <<"Cure is clone \n";
+    return new Cure () ;
+}
+
+void Cure::use(ICharacter& target)
+{
+        std::cout <<  " Cure:* heals " << &target << "  wounds * " << std::endl ;
+
 }

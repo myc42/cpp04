@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/24 16:32:21 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/27 12:36:47 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/28 18:11:16 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,8 @@ Cat& Cat::operator=(const Cat& otherCat)
 Cat::Cat(const Cat& other)
 {
     std::cout << "Dog copy constructor called\n";
-     _type = other._type;  
+     _type = other._type;
+      braiin = new Brain (*other.braiin) ;
 }
 std::string Cat::getType()const
 {
