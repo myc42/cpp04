@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:53:39 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:03:02 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:09:08 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@
 #include "Character.hpp"
 #include "Ice.hpp"
 #include "Cure.hpp"
+
 class Character : public ICharacter
 {
         private:
@@ -33,6 +34,8 @@ class Character : public ICharacter
                 void equip(AMateria* m) ;
                 void unequip(int idx) ;
                 void use(int idx, ICharacter& target) ;
+                Character& operator=(const Character& other) ;
+                Character(const Character& other);
                 
 } ;
 

@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:54:39 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:06:13 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:28:24 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,8 @@ class Ice : public AMateria
                 ~Ice () ;
                 AMateria* clone() const;
                 void use(ICharacter& target);
+                Ice& operator=(const Ice& other) ;
+                Ice(const Ice& other);
                 
 } ;
 

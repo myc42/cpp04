@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 14:08:31 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:01:06 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:28:38 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,4 +34,17 @@ AMateria* Ice::clone() const
 void Ice::use(ICharacter& target)
 {
     std::cout << "Ice: * shoots an ice bolt at " << &target << std::endl ;
+}
+
+
+Ice& Ice::operator=(const Ice& other) 
+{
+    if (this != &other)
+		AMateria::operator=(other);
+	return *this;
+}
+
+Ice::Ice(const Ice& other) : AMateria(other)
+{
+    
 }

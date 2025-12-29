@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 14:08:29 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:00:51 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:26:43 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,4 +36,17 @@ void Cure::use(ICharacter& target)
 {
         std::cout <<  " Cure:* heals " << &target << "  wounds * " << std::endl ;
 
+}
+
+
+Cure& Cure::operator=(const Cure& other) 
+{
+    if (this != &other)
+		AMateria::operator=(other);
+	return *this;
+}
+
+Cure::Cure(const Cure& other) : AMateria(other)
+{
+    
 }

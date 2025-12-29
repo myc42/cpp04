@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 16:30:57 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:44:44 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:22:17 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,3 +65,32 @@ void Character::unequip(int idx)
  }
  
  
+Character & Character::operator=(const Character& other) 
+{
+    if(this != &other)
+    {
+        _name = other._name ;
+        for (int i = 0; i < 4; i++) 
+        {
+            delete inventory[i];  // supprime l'ancien objet si présent
+             if (other.inventory[i])
+             inventory[i] = other.inventory[i]->clone();  // clone si autre objet
+             else
+             inventory[i] = 0;
+        }
+    } 
+    return *this;
+}
+
+Character::Character(const Character& other)
+{
+    _name = other._name;
+	for (int i = 0; i < 4; i++)
+	{
+		if (inventory[i])
+			inventory[i] = other.inventory[i]->clone();
+		else
+			inventory[i] = 0;
+	}
+    
+}

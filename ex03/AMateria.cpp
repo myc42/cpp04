@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/27 13:27:42 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:00:11 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:31:57 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,3 +37,15 @@ void AMateria::use(ICharacter& target)
     (void)target;
 }
 
+
+AMateria& AMateria::operator=(const AMateria& other) 
+{
+    if (this != &other)
+		_type = other._type;
+	return *this;
+}
+
+AMateria::AMateria(const AMateria& other) : _type(other._type)
+{
+    
+}

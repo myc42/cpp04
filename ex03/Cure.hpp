@@ -6,7 +6,7 @@
 /*   By: macoulib <macoulib@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/29 19:54:06 by macoulib          #+#    #+#             */
-/*   Updated: 2025/12/29 20:06:24 by macoulib         ###   ########.fr       */
+/*   Updated: 2025/12/29 21:23:16 by macoulib         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,8 @@ class Cure : public AMateria
                 ~Cure ();
                 AMateria* clone() const;
                 void use(ICharacter& target);
+                Cure& operator=(const Cure& other) ;
+                Cure(const Cure& other);
 };
 
 
